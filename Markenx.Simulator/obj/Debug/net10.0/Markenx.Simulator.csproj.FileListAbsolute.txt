@@ -16,3 +16,4 @@ C:\Users\chris\Documents\markenx\markenx-simulator\Markenx.Simulator\obj\Debug\n
 C:\Users\chris\Documents\markenx\markenx-simulator\Markenx.Simulator\obj\Debug\net10.0\Markenx.Simulator.pdb
 C:\Users\chris\Documents\markenx\markenx-simulator\Markenx.Simulator\obj\Debug\net10.0\Markenx.Simulator.genruntimeconfig.cache
 C:\Users\chris\Documents\markenx\markenx-simulator\Markenx.Simulator\obj\Debug\net10.0\ref\Markenx.Simulator.dll
+C:\Users\chris\Documents\markenx\markenx-simulator\Markenx.Simulator\obj\Debug\net10.0\Markenx.Simulator.sourcelink.json

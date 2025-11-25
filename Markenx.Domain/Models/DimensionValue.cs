@@ -1,5 +1,4 @@
 using System;
-using Markenx.Domain.Models;
 
 /// <summary>
 /// Represents the actual value (0–1) of a dimension for a specific consumer or product.

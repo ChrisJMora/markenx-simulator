@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Markenx.Simulator")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5390c2d8d0779dc07f2032740ca83b84a0f68530")]
 [assembly: System.Reflection.AssemblyProductAttribute("Markenx.Simulator")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Markenx.Simulator")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
