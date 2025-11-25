@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Markenx.Domain/Markenx.Domain.csproj" />
+  <Project Path="Markenx.Simulator/Markenx.Simulator.csproj" />
+</Solution>

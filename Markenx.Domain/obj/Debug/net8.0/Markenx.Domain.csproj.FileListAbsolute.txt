@@ -1,0 +1,11 @@
+C:\Users\chris\Documents\markenx\markenx-simulator\Markenx.Domain\bin\Debug\net8.0\Markenx.Domain.deps.json
+C:\Users\chris\Documents\markenx\markenx-simulator\Markenx.Domain\bin\Debug\net8.0\Markenx.Domain.dll
+C:\Users\chris\Documents\markenx\markenx-simulator\Markenx.Domain\bin\Debug\net8.0\Markenx.Domain.pdb
+C:\Users\chris\Documents\markenx\markenx-simulator\Markenx.Domain\obj\Debug\net8.0\Markenx.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chris\Documents\markenx\markenx-simulator\Markenx.Domain\obj\Debug\net8.0\Markenx.Domain.AssemblyInfoInputs.cache
+C:\Users\chris\Documents\markenx\markenx-simulator\Markenx.Domain\obj\Debug\net8.0\Markenx.Domain.AssemblyInfo.cs
+C:\Users\chris\Documents\markenx\markenx-simulator\Markenx.Domain\obj\Debug\net8.0\Markenx.Domain.csproj.CoreCompileInputs.cache
+C:\Users\chris\Documents\markenx\markenx-simulator\Markenx.Domain\obj\Debug\net8.0\Markenx.Domain.dll
+C:\Users\chris\Documents\markenx\markenx-simulator\Markenx.Domain\obj\Debug\net8.0\refint\Markenx.Domain.dll
+C:\Users\chris\Documents\markenx\markenx-simulator\Markenx.Domain\obj\Debug\net8.0\Markenx.Domain.pdb
+C:\Users\chris\Documents\markenx\markenx-simulator\Markenx.Domain\obj\Debug\net8.0\ref\Markenx.Domain.dll
